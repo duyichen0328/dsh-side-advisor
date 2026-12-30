@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "main": "index.js",
+  "license": "MIT",
   "exports": {
     ".": {
       "default": "./index.js"
@@ -22,5 +23,12 @@
       "immediately": true
     }
   },
-  "description": "侧边栏「现场顾问」：看主对话实时进度、跟只读顾问模型聊、聊明白可一键转达主对话；也可选模型以 fork 子代理方式从主对话派生一个右侧栏会话（继承上下文、可继续聊、可换模型）。"
+  "description": "DSH 侧边栏「现场顾问」：看主对话实时进度、问只读顾问、把结论转达回主对话；也可派生一个带进度简报的轻量 spawn 子代理顾问会话。",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "side-advisor",
+    "sidebar"
+  ]
 }
