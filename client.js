@@ -40,13 +40,13 @@ window.__ModuleLoader__.load({
 .dsa-progress-lines { margin:2px 0 0; padding-left:16px; font:var(--dsw-font-xxs-12);
   color:var(--dsw-alias-label-secondary); line-height:1.6; max-height:86px; overflow:auto; }
 .dsa-progress-toggle { align-self:flex-start; border:none; background:transparent; padding:0; cursor:pointer;
-  font:var(--dsw-font-xxs-12); color:var(--dsw-alias-state-accent-primary); }
+  font:var(--dsw-font-xxs-12); color:var(--dsw-alias-state-business-primary); }
 .dsa-chat { flex:1; min-height:0; overflow:auto; padding:4px 6px 6px; display:flex; flex-direction:column; gap:8px; }
 .dsa-empty { margin:10px 4px; color:var(--dsw-alias-label-tertiary); font:var(--dsw-font-xxs-12); line-height:1.7; }
 .dsa-msg { max-width:94%; padding:7px 10px; border-radius:10px; line-height:1.65; font-size:13px;
   white-space:pre-wrap; word-break:break-word; }
-.dsa-msg-user { align-self:flex-end; background:color-mix(in srgb, var(--dsw-alias-state-accent-primary) 13%, transparent);
-  border:1px solid color-mix(in srgb, var(--dsw-alias-state-accent-primary) 30%, transparent); }
+.dsa-msg-user { align-self:flex-end; background:color-mix(in srgb, var(--dsw-alias-state-business-primary) 13%, transparent);
+  border:1px solid color-mix(in srgb, var(--dsw-alias-state-business-primary) 30%, transparent); }
 .dsa-msg-assistant { align-self:flex-start; border:1px solid var(--dsw-alias-border-l1); background:transparent; }
 .dsa-msg-error { border-color:color-mix(in srgb, var(--dsw-alias-state-error-primary) 45%, transparent);
   color:var(--dsw-alias-state-error-primary); }
@@ -57,8 +57,8 @@ window.__ModuleLoader__.load({
   border-radius:6px; padding:1px 7px; font:var(--dsw-font-xxxs-11); color:var(--dsw-alias-label-secondary); }
 .dsa-inject-btn:hover { background:var(--dsw-alias-interactive-bg-hover); color:var(--dsw-alias-label-primary); }
 .dsa-inject-btn:disabled { opacity:.5; cursor:default; }
-.dsa-inject-btn-armed { border-color:color-mix(in srgb, var(--dsw-alias-state-accent-primary) 55%, transparent);
-  color:var(--dsw-alias-state-accent-primary); }
+.dsa-inject-btn-armed { border-color:color-mix(in srgb, var(--dsw-alias-state-business-primary) 55%, transparent);
+  color:var(--dsw-alias-state-business-primary); }
 .dsa-meta-btns { margin-left:auto; display:inline-flex; align-items:center; gap:6px; }
 .dsa-meta-btns .dsa-inject-btn { margin-left:0; }
 .dsa-say-btn { border:1px solid var(--dsw-alias-border-l1); background:transparent; cursor:pointer;
@@ -82,10 +82,11 @@ window.__ModuleLoader__.load({
 .dsa-input { flex:1; min-width:0; resize:vertical; min-height:34px; max-height:140px; padding:7px 9px;
   border-radius:8px; border:1px solid var(--dsw-alias-border-l1); background:transparent;
   color:var(--dsw-alias-label-primary); font:var(--dsw-font-s-14); line-height:1.5; outline:none; }
-.dsa-input:focus { border-color:color-mix(in srgb, var(--dsw-alias-state-accent-primary) 55%, transparent); }
+.dsa-input:focus { border-color:color-mix(in srgb, var(--dsw-alias-state-business-primary) 55%, transparent); }
 .dsa-send { flex:none; height:34px; padding:0 12px; border-radius:8px; border:none; cursor:pointer;
-  background:var(--dsw-alias-state-accent-primary); color:var(--dsw-alias-label-primary-foreground);
+  background:var(--dsw-alias-button-primary-fill); color:var(--dsw-alias-label-primary-foreground);
   font:var(--dsw-font-s-strong-14); }
+.dsa-send:hover:not(:disabled) { background:var(--dsw-alias-button-primary-hover); }
 .dsa-send:disabled { opacity:.45; cursor:default; }
 .dsa-foot-hint { display:flex; align-items:center; gap:6px; font:var(--dsw-font-xxxs-11); color:var(--dsw-alias-label-tertiary); }
 .dsa-reset { margin-left:auto; border:none; background:transparent; cursor:pointer; padding:0;
@@ -101,18 +102,19 @@ window.__ModuleLoader__.load({
   background:var(--dsw-alias-bg-layer-1, transparent); color:var(--dsw-alias-label-primary);
   font:var(--dsw-font-xxs-12); padding:0 6px; outline:none; }
 .dsa-select-effort { flex:none; width:96px; }
-.dsa-select:focus { border-color:color-mix(in srgb, var(--dsw-alias-state-accent-primary) 55%, transparent); }
+.dsa-select:focus { border-color:color-mix(in srgb, var(--dsw-alias-state-business-primary) 55%, transparent); }
 .dsa-select:disabled { opacity:.5; }
 .dsa-launch-btn { flex:none; height:30px; padding:0 10px; border-radius:7px; border:none; cursor:pointer;
-  background:var(--dsw-alias-state-accent-primary); color:var(--dsw-alias-label-primary-foreground);
+  background:var(--dsw-alias-button-primary-fill); color:var(--dsw-alias-label-primary-foreground);
   font:var(--dsw-font-xxs-12); font-weight:600; }
+.dsa-launch-btn:hover:not(:disabled) { background:var(--dsw-alias-button-primary-hover); }
 .dsa-launch-btn:disabled { opacity:.45; cursor:default; }
 .dsa-launched { display:flex; flex-direction:column; gap:3px; }
 .dsa-launched-row { display:flex; align-items:center; gap:6px; font:var(--dsw-font-xxxs-11);
   color:var(--dsw-alias-label-secondary); min-width:0; }
 .dsa-launched-row > span { flex:1; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
 .dsa-open-btn { flex:none; border:1px solid var(--dsw-alias-border-l1); background:transparent; cursor:pointer;
-  border-radius:6px; padding:1px 7px; font:var(--dsw-font-xxxs-11); color:var(--dsw-alias-state-accent-primary); }
+  border-radius:6px; padding:1px 7px; font:var(--dsw-font-xxxs-11); color:var(--dsw-alias-state-business-primary); }
 .dsa-open-btn:hover { background:var(--dsw-alias-interactive-bg-hover); }
 .dsa-tl { flex:none; margin:4px 6px 6px; padding:8px 10px; border-radius:10px;
   border:1px solid var(--dsw-alias-border-l1); display:flex; flex-direction:column; gap:4px; max-height:200px; overflow:auto; }
@@ -133,6 +135,8 @@ window.__ModuleLoader__.load({
 .dsa-fold-head { display:flex; align-items:center; gap:6px; width:100%; padding:6px 10px; border:none; cursor:pointer;
   background:transparent; color:var(--dsw-alias-label-primary); text-align:left; }
 .dsa-fold-head:hover { background:var(--dsw-alias-interactive-bg-hover); }
+.dsa-fold-bar { display:flex; align-items:center; gap:4px; padding-right:6px; }
+.dsa-fold-bar .dsa-fold-head { flex:1; min-width:0; width:auto; }
 .dsa-fold-title { flex:none; font:var(--dsw-font-s-strong-14); }
 .dsa-fold-summary { flex:1; min-width:0; font:var(--dsw-font-xxs-12); color:var(--dsw-alias-label-tertiary);
   overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
@@ -315,18 +319,21 @@ window.__ModuleLoader__.load({
       } catch { return null }
     }
 
-    /** 可折叠的外壳：默认收起，把空间让给下面的 AI 回复区 */
-    function FoldPanel({ title, summary, children }) {
+    /** 可折叠的外壳：默认收起，把空间让给下面的 AI 回复区；收起时标题栏右侧留一个快捷操作位（如「拉起顾问」） */
+    function FoldPanel({ title, summary, children, action }) {
       const [open, setOpen] = useState(false)
       return createElement('div', { className: 'dsa-fold' },
-        createElement('button', {
-          className: 'dsa-fold-head',
-          onClick: () => setOpen(!open),
-          title: open ? '收起' : '展开（查看时间线 / 留言信箱 / 子代理顾问启动器）',
-        },
-          createElement('span', { className: 'dsa-fold-title' }, title),
-          createElement('span', { className: 'dsa-fold-summary' }, summary || ''),
-          createElement('span', { className: 'dsa-fold-arrow' }, open ? '▾ 收起' : '▸ 展开'),
+        createElement('div', { className: 'dsa-fold-bar' },
+          createElement('button', {
+            className: 'dsa-fold-head',
+            onClick: () => setOpen(!open),
+            title: open ? '收起' : '展开（查看时间线 / 留言信箱 / 子代理顾问启动器）',
+          },
+            createElement('span', { className: 'dsa-fold-title' }, title),
+            createElement('span', { className: 'dsa-fold-summary' }, summary || ''),
+            createElement('span', { className: 'dsa-fold-arrow' }, open ? '▾ 收起' : '▸ 展开'),
+          ),
+          !open ? action || null : null,
         ),
         open ? createElement('div', { className: 'dsa-fold-body' }, children) : null,
       )
@@ -683,6 +690,12 @@ window.__ModuleLoader__.load({
             if (Array.isArray(launched) && launched.length) parts.push(`子代理顾问 ${launched.length} 个`)
             return parts.join(' · ') || '时间线 · 留言信箱 · 子代理顾问'
           })(),
+          action: createElement('button', {
+            className: 'dsa-launch-btn',
+            disabled: launching || !sid || !pickModelFrom(models, pickKey),
+            title: '拉起子代理顾问：新开一个不继承主对话历史的轻量顾问子代理会话（用当前选的模型），在右侧栏打开',
+            onClick: launch,
+          }, launching ? '拉起中…' : '拉起顾问'),
         },
           createElement(TimelineBlock, { key: 'tl', timeline }),
           createElement(MailboxBlock, { key: 'mb', mailbox }),
